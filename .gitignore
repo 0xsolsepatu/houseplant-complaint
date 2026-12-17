@@ -1,0 +1,7 @@
+kit.zip
+*-kit/
+__pycache__/
+*.pyc
+/output/
+bundle.tar.gz
+*.tar.gz
